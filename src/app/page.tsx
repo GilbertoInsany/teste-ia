@@ -34,6 +34,9 @@ export default function Home() {
           <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-neutral-300">
             Uma base limpa para comecar o site, trocar conteudos e evoluir o design com calma.
           </p>
+          <p className="mt-8 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-medium text-neutral-200">
+            Deploy de teste ativo pela Vercel.
+          </p>
         </div>
       </section>
     </main>
